@@ -1,0 +1,7 @@
+name: Direnv Integration
+description: Loads a direnv environment after checkout
+author: https://github.com/sundbry
+requirements: []
+configuration:
+  properties: {}
+  additionalProperties: false
